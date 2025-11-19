@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <meta http-equiv="refresh" content="0; url=pages/beranda.html" />
+  <link rel="canonical" href="pages/beranda.html" />
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;background:#f6f7f9;color:#333}
+    a{color:#0b5;}
+    .box{background:#fff;padding:24px 28px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  </style>
+  <script>
+    // Fallback redirect for environments that ignore meta refresh
+    window.addEventListener('DOMContentLoaded',()=>{
+      const target = 'pages/beranda.html';
+      if(location.pathname.endsWith('index.html') || location.pathname.endsWith('/')){
+        try{ window.location.replace(target); }catch(e){ window.location.href = target; }
+      }
+    });
+  </script>
+</head>
+<body>
+  <div class="box">
+    <p>Mengarahkan ke halaman utama… Jika tidak otomatis, klik tautan berikut:</p>
+    <p><a href="pages/beranda.html">Buka Beranda</a></p>
+  </div>
+</body>
+</html>

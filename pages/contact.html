@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontak · Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div id="layout-header"></div>
+
+  <main class="container">
+    <section class="contact">
+      <h1 class="section-title">Hubungi Saya</h1>
+      <div class="grid">
+        <form class="card" id="contact-form">
+          <label>Nama<br/>
+            <input name="name" required style="width:100%;padding:10px;border-radius:10px;border:1px solid #e5e7eb" />
+          </label>
+          <br/>
+          <label>Email<br/>
+            <input type="email" name="email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid #e5e7eb" />
+          </label>
+          <br/>
+          <label>Pesan<br/>
+            <textarea name="message" rows="5" required style="width:100%;padding:10px;border-radius:10px;border:1px solid #e5e7eb"></textarea>
+          </label>
+          <br/>
+          <button class="cta" type="submit">Kirim</button>
+          <p id="form-status" class="muted" style="margin-top:10px"></p>
+        </form>
+        <div class="info">
+          <p>📧 amelyaeka@gmail.com</p>
+          <p>📱 08xx-xxxx-xxxx</p>
+          <p class="muted">Terbuka untuk kolaborasi, magang, dan peluang kerja.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="layout-footer"></div>
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projek · Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .project-image a { display: block; }
+    .project-image img { transition: transform 0.3s; cursor: pointer; }
+    .project-image img:hover { transform: scale(1.02); }
+    
+    /* Lightbox styles */
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+    }
+    .lightbox.active { display: flex; }
+  </style>
+</head>
+<body>
+  <div id="layout-header"></div>
+
+  <header class="project-hero">
+    <div class="container">
+      <h1 style="margin:0">Projek</h1>
+      <p class="muted" style="color:#d1d5db">Beberapa karya aplikasi dan antarmuka yang saya kerjakan.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="project-grid">
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <a href="../image/ValtChat.jpg" class="lightbox-trigger">
+              <img src="../image/ValtChat.jpg" alt="App Mobile Chat" style="width:100%;border-radius:12px" onerror="this.src='https://images.unsplash.com/photo-1633113210164-66b01d311d4b?q=80&w=1200&auto=format&fit=crop'">
+            </a>
+          </div>
+          <div class="project-info">
+            <h3>App Mobile Chat</h3>
+            <p>Proyek ini mengimplementasikan sistem otentikasi pengguna, manajemen panggilan, dan status dengan CRUD menggunakan Node.js, Express, dan MySQL. Fitur utama meliputi verifikasi nomor, registrasi, unggah gambar profil, serta pengelolaan panggilan dan status secara efisien.</p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <a href="../image/SchoolApp.jpg" class="lightbox-trigger">
+              <img src="../image/SchoolApp.jpg" alt="School App" style="width:100%;border-radius:12px" onerror="this.src='https://images.unsplash.com/photo-1526406915894-6c1d6bb060b9?q=80&w=1200&auto=format&fit=crop'">
+            </a>
+          </div>
+          <div class="project-info">
+            <h3>School App</h3>
+            <p>Kelola aktivitas sekolah dengan mudah melalui antarmuka yang intuitif dan ramah pengguna.</p>
+            <div class="project-tags">
+              <span class="tag">Mobile</span>
+              <span class="tag">UI/UX</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <a href="../image/AuthHub.jpg" class="lightbox-trigger">
+              <img src="../image/AuthHub.jpg" alt="AuthHub" style="width:100%;border-radius:12px" onerror="this.src='https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop'">
+            </a>
+          </div>
+          <div class="project-info">
+            <h3>AuthHub</h3>
+            <p>Mengimplementasikan autentikasi pada aplikasi mobile menggunakan JWT ( JSON Web Token ), Flutter, API dengan ExpressJS, dan Firebase sebagai database.</p>
+            <div class="project-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <a href="../image/AppMobilejobCom.jpg" class="lightbox-trigger">
+              <img src="../image/AppMobilejobCom.jpg" alt="App Mobile Jobcom" style="width:100%;border-radius:12px" onerror="this.src='https://images.unsplash.com/photo-1521791055366-0d553872125f?q=80&w=1200&auto=format&fit=crop'">
+            </a>
+          </div>
+          <div class="project-info">
+            <h3>App Mobile Jobcom</h3>
+            <p>aplikasi mobile yang memudahkan pengguna mencari dan melamar pekerjaan secara cepat. Aplikasi ini dilengkapi fitur pencarian lowongan, profil pengguna, unggah CV, serta notifikasi status lamaran untuk pengalaman rekrutmen yang efisien dan praktis.</p>
+            <div class="project-tags">
+              <span class="tag">Mobile</span>
+              <span class="tag">Job Portal</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-image">
+            <div style="position:relative;padding-top:56.25%">
+              <iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px" src="https://www.youtube.com/embed/TSR-zHX4r44" title="Demo Real-time CRUD" allowfullscreen></iframe>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Eksplorasi Fitur Real-time</h3>
+            <p>Membangun sistem real-time CRUD dengan Ajax, jQuery, MySQL dan Golang. Implementasi pembaruan data secara real-time tanpa refresh halaman menggunakan teknik polling dan WebSocket untuk pengalaman pengguna yang responsif.</p>
+            <div class="project-tags">
+              <span class="tag">Real-time</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">Golang</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="layout-footer"></div>
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="">
+  </div>
+  <script src="../js/main.js"></script>
+  <script src="../js/project.js"></script>
+  <script>
+    document.querySelectorAll('.lightbox-trigger').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const lightbox = document.getElementById('lightbox');
+        const img = document.getElementById('lightbox-img');
+        img.src = this.href;
+        lightbox.classList.add('active');
+        
+        lightbox.addEventListener('click', () => {
+          lightbox.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
